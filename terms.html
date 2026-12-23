@@ -6,13 +6,17 @@
 <title>이용약관 · 교대 한눈에</title>
 <meta name="description" content="텐더오트 스튜디오 「교대 한눈에」 앱의 이용약관">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="./style.css">
 </head>
-<body>
-<div class="wrap">
+<body class="t-shift">
+<div class="wrap doc">
   <header>
-    <a class="brand" href="./"><span class="dot"></span>텐더오트 스튜디오</a>
-    <nav><a href="./#apps">앱</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보 처리방침</a><a href="./#contact">문의</a></nav>
+    <div class="top"><a href="./">텐더오트 스튜디오</a><a href="./#contact">문의</a></div>
+    <div class="apphead"><img src="icon.png" alt="" width="48" height="48">교대 한눈에</div>
+    <nav class="tabs" aria-label="문서"><a href="privacy.html">개인정보 처리방침</a><a href="terms.html" aria-current="page">이용약관</a></nav>
   </header>
 
   <main>
@@ -20,11 +24,9 @@
     <p class="lead">이 약관은 텐더오트 스튜디오(이하 "운영자")가 제공하는 「교대 한눈에」 앱(이하 "앱")을 이용할 때 운영자와 이용자 사이의 권리, 의무와 책임을 정합니다.</p>
     <p class="muted">시행일: 2026년 11월 4일 · 최종 변경: 2026년 12월 20일 (Android 앱 안 구독 종료 반영)</p>
 
-    <div class="card toc">
-      <a href="#t1">1. 약관의 효력과 변경</a> · <a href="#t2">2. 서비스 내용</a> · <a href="#t3">3. PRO 이용 방법과 결제</a> · <a href="#t4">4. 구독 해지와 환불</a> · <a href="#t5">5. 광고</a> · <a href="#t6">6. 알람과 정보의 한계</a> · <a href="#t7">7. 데이터와 백업</a> · <a href="#t8">8. 금지 행위</a> · <a href="#t9">9. 서비스 변경과 중단</a> · <a href="#t10">10. 책임의 제한</a> · <a href="#t11">11. 분쟁 해결</a> · <a href="#t12">12. 운영자 정보</a>
-    </div>
+    <details class="toc"><summary>목차</summary><nav><a href="#t1">1. 약관의 효력과 변경</a><a href="#t2">2. 서비스 내용</a><a href="#t3">3. PRO 이용 방법과 결제</a><a href="#t4">4. 구독 해지와 환불</a><a href="#t5">5. 광고</a><a href="#t6">6. 알람과 정보의 한계</a><a href="#t7">7. 데이터와 백업</a><a href="#t8">8. 금지 행위</a><a href="#t9">9. 서비스 변경과 중단</a><a href="#t10">10. 책임의 제한</a><a href="#t11">11. 분쟁 해결</a><a href="#t12">12. 운영자 정보와 문의</a></nav></details>
 
-    <h2 id="t1">1. 약관의 효력과 변경</h2>
+<h2 id="t1">1. 약관의 효력과 변경</h2>
     <ul>
       <li>이 약관은 이 페이지와 앱 안에 게시하며, 이용자가 앱을 설치해 이용하면 이 약관에 동의한 것으로 봅니다.</li>
       <li>운영자는 관련 법령을 어기지 않는 범위에서 약관을 바꿀 수 있습니다. 바뀐 약관은 시행일 7일 전부터, 이용자에게 불리한 변경은 30일 전부터 이 페이지에 알립니다.</li>
@@ -112,9 +114,11 @@
   </main>
 
   <footer>
-    상호 텐더오트 스튜디오 (Tenderoat Studio) · 대표 김민송<br>
-    사업자등록번호 497-03-04104 · 강원특별자치도 원주시<br>
-    <a href="./">홈</a> · <a href="terms.html">이용약관</a> · <a href="privacy.html">개인정보 처리방침</a> · © 2026 Tenderoat Studio
+    상호 텐더오트 스튜디오 (Tenderoat Studio)<br>
+    대표 김민송<br>
+    사업자등록번호 497-03-04104<br>
+    강원특별자치도 원주시<br>
+    © 2026 Tenderoat Studio
   </footer>
 </div>
 </body>
