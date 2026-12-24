@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>텐더오트 스튜디오</title>
-<meta name="description" content="텐더오트 스튜디오는 일상에서 바로 쓰는 앱을 만듭니다. 교대근무 알람·근무표 「교대 한눈에」, 힐링 디펜스 「모찌 키우기 디펜스」, 돈을 내 시간으로 보는 가계부 「행캐」.">
+<meta name="description" content="텐더오트 스튜디오는 일상에서 바로 쓰는 앱을 만듭니다. 교대근무 알람·근무표 「교대 한눈에」, 돈을 내 시간으로 보는 가계부 「행캐」.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,6 @@
       <p>텐더오트 스튜디오(Tenderoat Studio)는 원주에 있는 1인 앱 스튜디오입니다. 필요한 것만 담은, 한눈에 보이는 앱을 만듭니다.</p>
       <ul class="pick" id="apps">
         <li><a href="#shift"><img src="icon.png" alt="" width="76" height="76">교대 한눈에</a></li>
-        <li><a href="#mochi"><img src="mochi/icon-512.png" alt="" width="76" height="76">모찌 키우기</a></li>
         <li><a href="#haengcae"><img src="haengcae/icon.png" alt="" width="76" height="76">행캐</a></li>
       </ul>
     </section>
@@ -40,17 +39,6 @@
         <a href="https://apps.apple.com/kr/app/id6829147929">App Store에서 보기</a>
       </div>
       <div class="docs"><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용약관</a></div>
-    </section>
-
-    <section class="app mochi" id="mochi">
-      <h2>모찌 키우기 디펜스</h2>
-      <p class="say">터치로 키우는 말랑 모찌! 떡 도둑들로부터 지켜주세요. 강제 광고 없는 힐링 디펜스예요.</p>
-      <div class="demo">
-        <button class="poke" id="poke" type="button" aria-label="모찌 톡톡 누르기"><img src="mochi/icon-512.png" alt="" width="280" height="280"></button>
-        <p class="note" id="poked" aria-live="polite">모찌를 톡톡 눌러 보세요</p>
-      </div>
-      <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.tenderoat.mochi">Google Play에서 보기</a></div>
-      <div class="docs"><a href="mochi/privacy.html">개인정보 처리방침</a><a href="mochi/terms.html">이용약관</a></div>
     </section>
 
     <section class="app cash" id="haengcae">
@@ -91,11 +79,6 @@
     var s=document.createElement('span');s.textContent=names[i]+' '+d.getDate();
     if(i===now.getDay())li.classList.add('now');
     li.insertBefore(s,li.firstChild);
-  });
-  var n=0,p=document.getElementById('poke'),t;
-  p.addEventListener('click',function(){
-    n++;p.classList.add('on');clearTimeout(t);t=setTimeout(function(){p.classList.remove('on')},120);
-    document.getElementById('poked').textContent=n+'번 톡톡!';
   });
   var price=document.getElementById('price'),wage=document.getElementById('wage');
   function won(v){return Number(v).toLocaleString('ko-KR')+'원'}
