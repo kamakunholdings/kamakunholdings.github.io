@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>텐더오트 스튜디오</title>
-<meta name="description" content="텐더오트 스튜디오는 일상에서 바로 쓰는 앱을 만듭니다. 교대근무 알람·근무표 「교대 한눈에」, 돈을 내 시간으로 보는 가계부 「행캐」.">
+<meta name="description" content="텐더오트 스튜디오는 일상에서 바로 쓰는 앱을 만듭니다. 교대근무 알람·근무표 「교대 한눈에」, 돈을 내 시간으로 보는 가계부 「행캐」, 운동 기록 앱 「오버로드」(출시 예정).">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,18 +22,20 @@
       <ul class="pick" id="apps">
         <li><a href="#shift"><img src="icon.png" alt="" width="76" height="76">교대 한눈에</a></li>
         <li><a href="#haengcae"><img src="haengcae/icon.png" alt="" width="76" height="76">행캐</a></li>
+        <li><a href="#overload"><img src="overload/icon.png" alt="" width="76" height="76">오버로드</a></li>
       </ul>
     </section>
 
     <section class="app shift" id="shift">
       <h2>교대 한눈에</h2>
       <p class="say">교대근무 일정에 맞춰 울리는 알람과 근무표 달력. 회원가입 없이, 모든 기록은 내 휴대폰에만 저장돼요.</p>
-      <div class="demo">
-        <ul class="week" id="week" aria-label="근무표 예시">
-          <li><b class="d">주</b></li><li><b class="d">주</b></li><li><b class="n">야</b></li><li><b class="n">야</b></li><li><b class="o">비</b></li><li><b class="o">휴</b></li><li><b class="d">주</b></li>
-        </ul>
-        <p class="note">이번 주 근무표 예시</p>
-      </div>
+      <ul class="shots" tabindex="0" aria-label="교대 한눈에 화면">
+        <li><p>근무, 메모, 대근이 달력 한 장에</p><img src="shots/shift-cal.webp" alt="달력에 근무표, 메모, 연차, 교육 일정이 함께 보이는 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>연차든 하루든, 쉬는 날만 알람 끄기 <small>PRO</small></p><img src="shots/shift-leave.webp" alt="10월 27일부터 31일까지 연차 기간을 골라 알람을 끄는 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>오늘 근무와 다음 알람을 첫 화면에</p><img src="shots/shift-today.webp" alt="오늘 휴무, 내일 휴무, 다음 알람 07:29가 보이는 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>주간 알람 따로, 야간 알람 따로</p><img src="shots/shift-alarm.webp" alt="주간 근무에 맞춘 알람 세 개가 보이는 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>불규칙 근무는 날짜만 눌러서</p><img src="shots/shift-edit.webp" alt="근무를 고르고 달력 날짜를 눌러 넣는 화면" width="600" height="1140" loading="lazy"></li>
+      </ul>
       <div class="stores two">
         <a href="https://play.google.com/store/apps/details?id=com.shiftcycle.clock">Google Play에서 보기</a>
         <a href="https://apps.apple.com/kr/app/id6829147929">App Store에서 보기</a>
@@ -44,15 +46,27 @@
     <section class="app cash" id="haengcae">
       <h2>행캐</h2>
       <p class="say">쓴 돈이 내가 몇 시간 일한 값인지 보여주는 가계부. 회원가입 없이, 기록은 내 휴대폰에만 저장돼요.</p>
-      <div class="demo calc">
-        <label for="price">사고 싶은 것 <b id="priceText">30,000원</b></label>
-        <input id="price" type="range" min="1000" max="300000" step="1000" value="30000">
-        <label for="wage">내 시급 <b id="wageText">15,000원</b></label>
-        <input id="wage" type="range" min="10000" max="60000" step="500" value="15000">
-        <output id="hours" for="price wage">2시간 일한 값</output>
-      </div>
+      <ul class="shots" tabindex="0" aria-label="행캐 화면">
+        <li><p>쓰기 전에, 몇 시간 일한 돈인지</p><img src="shots/cash-record.webp" alt="35,000원이 2시간 2분 일한 값으로 보이는 기록 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>남은 생활비 하나만 크게</p><img src="shots/cash-home.webp" alt="남은 생활비 80만 6천원이 크게 보이는 홈 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>참은 돈이 항아리에 차곡차곡</p><img src="shots/cash-skip.webp" alt="참은 돈 16만 6천원이 항아리에 쌓인 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>한 달 지출이 달력에 한눈에</p><img src="shots/cash-history.webp" alt="날짜마다 쓴 돈과 번 돈이 적힌 달력 화면" width="600" height="1140" loading="lazy"></li>
+      </ul>
       <div class="stores"><span>출시 준비 중이에요</span></div>
       <div class="docs"><a href="haengcae/privacy.html">개인정보 처리방침</a><a href="haengcae/terms.html">이용약관</a></div>
+    </section>
+
+    <section class="app over" id="overload">
+      <h2>오버로드</h2>
+      <p class="say">지난번보다 조금 더 들게 도와주는 운동 기록 앱. 세트마다 지난 기록이 옆에 보여요.</p>
+      <ul class="shots" tabindex="0" aria-label="오버로드 화면">
+        <li><p>지난번 무게를 보면서 조금 더</p><img src="shots/over-log.webp" alt="랫풀다운 72.4kg 11회를 끝내고 지난번 66.3kg과 비교하는 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>세트가 끝나면 쉬는 시간 자동 시작</p><img src="shots/over-rest.webp" alt="남은 휴식 58초가 줄어드는 원판 시계 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>오늘 할 루틴이 바로 보이게</p><img src="shots/over-home.webp" alt="루틴 네 개가 원판으로 보이고 며칠째 안 했는지 적힌 홈 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>무슨 요일에 어디 했는지 색으로</p><img src="shots/over-cal.webp" alt="운동한 날이 루틴 색으로 표시된 달력 화면" width="600" height="1140" loading="lazy"></li>
+      </ul>
+      <div class="stores"><span>출시 예정이에요</span></div>
+      <div class="docs"><a href="overload/privacy.html">개인정보 처리방침</a><a href="overload/terms.html">이용약관</a></div>
     </section>
 
     <section class="ask" id="contact">
@@ -70,26 +84,5 @@
     © 2026 Tenderoat Studio
   </footer>
 </div>
-<script>
-// 근무표 예시: 이번 주 날짜를 넣고 오늘을 표시
-(function(){
-  var names='일월화수목금토',now=new Date(),cells=document.querySelectorAll('#week li');
-  cells.forEach(function(li,i){
-    var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()-now.getDay()+i);
-    var s=document.createElement('span');s.textContent=names[i]+' '+d.getDate();
-    if(i===now.getDay())li.classList.add('now');
-    li.insertBefore(s,li.firstChild);
-  });
-  var price=document.getElementById('price'),wage=document.getElementById('wage');
-  function won(v){return Number(v).toLocaleString('ko-KR')+'원'}
-  function show(){
-    var m=Math.round(price.value/wage.value*60),h=Math.floor(m/60);m%=60;
-    document.getElementById('priceText').textContent=won(price.value);
-    document.getElementById('wageText').textContent=won(wage.value);
-    document.getElementById('hours').textContent=[h?h+'시간':'',m?m+'분':''].filter(Boolean).join(' ')+' 일한 값';
-  }
-  price.addEventListener('input',show);wage.addEventListener('input',show);show();
-})();
-</script>
 </body>
 </html>
