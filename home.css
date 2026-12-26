@@ -81,3 +81,13 @@ footer{margin:40px calc(50% - 50vw) 0;padding:24px 16px calc(104px + env(safe-ar
   .shots img{border-width:4px;border-radius:20px;box-shadow:0 5px 12px rgba(0,0,0,.2)}
 }
 @supports not (height:1svh){@media (max-width:759px){.app{--ph:260px}}}
+
+/* 첫 화면 색: 제목은 형광펜, 상태는 앱 색 버튼 */
+.hero{--b:#b4cff6;--y:#f7dc8c}
+@media (prefers-color-scheme:dark){.hero{--b:#2d568f;--y:#7d6218}}
+.hero h1 span{width:max-content;margin:0 auto;padding:0 7px;overflow:visible;background:linear-gradient(var(--b),var(--b)) 0 86%/100% 30% no-repeat;animation:mark .6s .75s cubic-bezier(.3,.7,.2,1) both}
+.hero h1 span+span{background-image:linear-gradient(var(--y),var(--y));animation-delay:.95s}
+@keyframes mark{from{background-size:0 30%}}
+@keyframes up{from{opacity:0;transform:translateY(45%)}}
+.pick small,.pick .on{width:max-content;margin:9px auto 0;padding:5px 13px;border-radius:99px;font-weight:600;color:#17212f}
+.k-shift small{background:#b4cff6}.k-haengcae small{background:#f7dc8c}.pick .k-overload small{background:#565d69;color:#fff}
