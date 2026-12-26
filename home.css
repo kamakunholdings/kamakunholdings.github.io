@@ -66,3 +66,18 @@ footer{margin:40px calc(50% - 50vw) 0;padding:24px 16px calc(104px + env(safe-ar
 .fl img{width:36px;height:36px;border-radius:10px}
 .fl .home{padding:0 12px}
 .fl .q{padding:0 18px;background:var(--text);color:var(--bg)}
+
+/* 폰에서는 이름, 설명, 다운로드, 화면 사진이 스크롤 없이 한 화면에 들어온다 */
+@media (max-width:759px){
+  .app{--ph:clamp(200px,calc(100svh - 396px),475px);padding-top:20px}
+  .app h2{font-size:26px;margin-bottom:2px}
+  .app .say{font-size:15.5px;line-height:1.55;margin-bottom:14px}
+  .stores{margin-bottom:18px}
+  .stores a,.stores span{min-height:52px}
+  .shots{grid-auto-columns:calc(var(--ph)*10/19);gap:11px;margin-bottom:6px;padding-bottom:12px}
+  .shots li{justify-content:flex-end}
+  .shots p{font-size:15px;line-height:1.35;margin-bottom:8px}
+  .shots small{font-size:11px;padding:0 6px}
+  .shots img{border-width:4px;border-radius:20px;box-shadow:0 5px 12px rgba(0,0,0,.2)}
+}
+@supports not (height:1svh){@media (max-width:759px){.app{--ph:260px}}}
