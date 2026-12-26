@@ -29,7 +29,10 @@ body{overflow-x:clip}
 .over{background:#565d69;color:#fff}
 .over .say{color:#eceef1}
 .stores a,.stores span{border-radius:99px}
+.stores{margin:0 0 26px}
 .stores.two{grid-template-columns:1fr 1fr}
+.stores a{flex-direction:column;min-height:58px;line-height:1.3;font-size:17px}
+.stores small{font-size:13px;font-weight:400;opacity:.85}
 .shift .stores a{background:#17212f;color:#fff}
 .cash .stores a{background:#17212f;color:#fff}
 .over .stores a{background:#fff;color:#17212f}
@@ -37,7 +40,7 @@ body{overflow-x:clip}
 .over .stores span{border:0;background:rgba(255,255,255,.18);color:#fff}
 @media (max-width:759px){
   .app{padding:28px 18px 14px}
-  .app .say{font-size:16px}
+  .app .say{font-size:16px;margin-bottom:18px}
   .shots{margin:0 -18px 22px;padding:0 18px 14px;scroll-padding-left:18px}
 }
 
