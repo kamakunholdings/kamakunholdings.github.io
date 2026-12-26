@@ -98,3 +98,14 @@ footer{margin:40px calc(50% - 50vw) 0;padding:24px 16px calc(104px + env(safe-ar
 .top small{display:block;color:var(--sub);font-size:13px;font-weight:400}
 .top a+a{padding:0 18px;border:1.5px solid var(--text);border-radius:99px;font-size:15px}
 .top a+a:active{background:var(--text);color:var(--bg)}
+
+/* 줄 맞춤: 버튼 글자는 한 줄, 사진 제목은 두 줄 자리를 똑같이 쓴다 */
+.app{position:relative}
+.stores a,.stores span{padding-left:8px;padding-right:8px;text-align:center;white-space:nowrap}
+.stores small{display:block}
+@media (max-width:759px){
+  .stores a,.stores span{font-size:16px}
+  .stores small{font-size:12.5px}
+  .shots li{justify-content:space-between}
+  .shots p{min-height:2.7em;letter-spacing:-.04em}
+}
