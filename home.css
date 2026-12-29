@@ -109,3 +109,12 @@ footer{margin:40px calc(50% - 50vw) 0;padding:24px 16px calc(104px + env(safe-ar
   .shots li{justify-content:space-between}
   .shots p{min-height:2.7em;letter-spacing:-.04em}
 }
+
+/* 뽀글: 얕은 바다색. 앱이 네 개라 첫 화면은 폰에서 두 줄로 놓는다 */
+.pop{background:#8fd6e0}
+.pop .say{color:#17384a}
+.pop .stores span{border:0;background:rgba(255,255,255,.6);color:#0b2f4a}
+.k-bbogeul small{background:#8fd6e0}
+.pick li:nth-child(4){animation-delay:.96s}
+.hero .pick{grid-template-columns:repeat(4,1fr);max-width:620px}
+@media (max-width:759px){.hero .pick{grid-template-columns:repeat(2,1fr);max-width:300px;row-gap:22px;margin-top:32px}.fl{gap:2px}.fl a{min-width:44px}.fl .q{padding:0 14px}}
