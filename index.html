@@ -6,11 +6,11 @@
 <title>텐더오트 스튜디오</title>
 <meta name="description" content="텐더오트 스튜디오는 일상에서 바로 쓰는 앱을 만듭니다. 교대근무 알람·근무표 「교대 한눈에」, 돈을 내 시간으로 보는 가계부 「행캐」, 운동 기록 앱 「오버로드」(출시 예정), 수영한 만큼 바다가 깊어지는 「뽀글」(준비 중).">
 <link rel="icon" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/line-seed-sans-kr@6.0.2/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/line-seed-sans-kr@6.0.2/700.css">
 <link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="home.css?12">
+<link rel="stylesheet" href="home.css?13">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -20,13 +20,13 @@
   <main>
     <section class="hero">
       <h1><span><i>편리하고</i></span><span><i>유용하게</i></span></h1>
-      <p>텐더오트 스튜디오는<br>필요한 것만 담은,<br>한눈에 보이는 앱을 만듭니다.</p>
-      <ul class="pick" id="apps">
-        <li class="k-shift"><a href="#shift"><img src="icon.png" alt="" width="84" height="84">교대 한눈에<small class="on">지금 받기</small></a></li>
-        <li class="k-haengcae"><a href="#haengcae"><img src="haengcae/icon.png" alt="" width="84" height="84">행캐<small>준비 중</small></a></li>
-        <li class="k-overload"><a href="#overload"><img src="overload/icon.png" alt="" width="84" height="84">오버로드<small>출시 예정</small></a></li>
-        <li class="k-bbogeul"><a href="#bbogeul"><img src="bbogeul/icon.png" alt="" width="84" height="84">뽀글<small>준비 중</small></a></li>
+      <ul class="who" id="apps">
+        <li><a class="c-shift" href="#shift"><img src="icon.png" alt="교대 한눈에" width="62" height="62"><span class="t"><b>교대·교번·스케줄 근무자</b><small>쉬는 날인데 알람에 깬 적 있다면</small></span><i>더보기 ›</i></a></li>
+        <li><a class="c-haengcae" href="#haengcae"><img src="haengcae/icon.png" alt="행캐" width="62" height="62"><span class="t"><em>출시예정</em><b>월급이 스쳐 가는 직장인</b><small>다 어디 썼는지 모르겠다면</small></span><i>더보기 ›</i></a></li>
+        <li><a class="c-overload" href="#overload"><img src="overload/icon.png" alt="오버로드" width="62" height="62"><span class="t"><em>출시예정</em><b>무게 까먹는 헬스인</b><small>저번에 몇 kg 들었더라?</small></span><i>더보기 ›</i></a></li>
+        <li><a class="c-bbogeul" href="#bbogeul"><img src="bbogeul/icon.png" alt="뽀글" width="62" height="62"><span class="t"><em>출시예정</em><b>수영장 다니는 사람</b><small>오늘 몇 바퀴 돌았더라?</small></span><i>더보기 ›</i></a></li>
       </ul>
+      <button class="share" id="share" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v7h14v-7"/></svg><span role="status">필요한 친구에게 공유하기</span></button>
     </section>
 
     <section class="app shift" id="shift">
@@ -38,6 +38,7 @@
       </div>
       <div class="os" id="os-and" role="tabpanel" aria-labelledby="tab-and">
         <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.shiftcycle.clock"><small>무료 다운로드</small>Google Play</a></div>
+        <button class="send" type="button" data-id="shift" data-msg="쉬는 날엔 안 울리는 교대근무 알람이래. 너 생각나서 보내"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v7h14v-7"/></svg><span role="status">교대근무하는 친구에게 보내기</span></button>
         <ul class="shots promo" tabindex="0" aria-label="교대 한눈에 안드로이드 장점">
           <li><img src="shots/shift-and-1.webp" alt="내일 근무 뭐더라? 폰만 켜면 바로 보여요. 오늘 휴무, 내일 주간이 보이는 홈 화면 달력" width="810" height="1080" loading="lazy"></li>
           <li><img src="shots/shift-and-2.webp" alt="쉬는 날엔 새벽 알람이 안 울려요. 오늘은 휴무라 다음 알람이 내일 05:30으로 보이는 화면" width="810" height="1080" loading="lazy"></li>
@@ -50,6 +51,7 @@
       </div>
       <div class="os" id="os-ios" role="tabpanel" aria-labelledby="tab-ios">
         <div class="stores"><a href="https://apps.apple.com/kr/app/id6829147929"><small>무료 다운로드 · iOS 26 이상</small>App Store</a></div>
+        <button class="send" type="button" data-id="shift" data-msg="쉬는 날엔 안 울리는 교대근무 알람이래. 너 생각나서 보내"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v7h14v-7"/></svg><span role="status">교대근무하는 친구에게 보내기</span></button>
         <ul class="shots promo" tabindex="0" aria-label="교대 한눈에 아이폰 장점">
           <li><img src="shots/shift-ios-1.webp" alt="무음으로 자도 출근 알람은 울려요. 잠긴 아이폰에서 주간 알람이 울리는 화면" width="810" height="1080" loading="lazy"></li>
           <li><img src="shots/shift-ios-2.webp" alt="주간, 야간, 휴무에 맞춰 알람이 알아서 바뀌어요. 쉬는 날에는 울리지 않아요" width="810" height="1080" loading="lazy"></li>
@@ -66,7 +68,8 @@
     <section class="app cash" id="haengcae">
       <h2>행캐</h2>
       <p class="say">쓴 돈이 몇 시간 일한 값인지 보는 가계부.<br>기록은 내 휴대폰에만 저장돼요.</p>
-            <div class="stores"><span>출시 준비 중이에요</span></div>
+            <div class="stores"><span>출시 예정이에요</span></div>
+      <button class="send" type="button" data-id="haengcae" data-msg="쓴 돈이 몇 시간 일한 값인지 보여 주는 가계부래. 너 생각나서 보내"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v7h14v-7"/></svg><span role="status">월급이 스쳐 가는 친구에게 보내기</span></button>
 <ul class="shots" tabindex="0" aria-label="행캐 화면">
         <li><p>쓰기 전에,<br>몇 시간 일한 값</p><img src="shots/cash-record.webp" alt="35,000원이 2시간 2분 일한 값으로 보이는 기록 화면" width="600" height="1140" loading="lazy"></li>
         <li><p>남은 생활비 하나만 크게</p><img src="shots/cash-home.webp" alt="남은 생활비 80만 6천원이 크게 보이는 홈 화면" width="600" height="1140" loading="lazy"></li>
@@ -80,6 +83,7 @@
       <h2>오버로드</h2>
       <p class="say">지난번보다 조금 더 들게 돕는 운동 기록.<br>세트마다 지난 기록이 옆에 보여요.</p>
             <div class="stores"><span>출시 예정이에요</span></div>
+      <button class="send" type="button" data-id="overload" data-msg="지난번 무게를 보면서 하는 운동 기록 앱이래. 너 생각나서 보내"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v7h14v-7"/></svg><span role="status">헬스하는 친구에게 보내기</span></button>
 <ul class="shots" tabindex="0" aria-label="오버로드 화면">
         <li><p>지난번 무게를 보면서 조금 더</p><img src="shots/over-log.webp?4" alt="랫풀다운 1세트를 72.4kg 11회로 끝내고 지난번 66.3kg과 비교하는 화면" width="600" height="1140" loading="lazy"></li>
         <li><p>세트가 끝나면<br>휴식 자동 시작</p><img src="shots/over-rest.webp?4" alt="남은 휴식 59초가 줄어드는 원판 시계 화면" width="600" height="1140" loading="lazy"></li>
@@ -96,7 +100,8 @@
     <section class="app pop" id="bbogeul">
       <h2>뽀글</h2>
       <p class="say">수영한 만큼 바다가 깊어지는 수영 기록.<br>기록은 내 휴대폰에만 저장돼요.</p>
-      <div class="stores"><span>출시 준비 중이에요</span></div>
+      <div class="stores"><span>출시 예정이에요</span></div>
+      <button class="send" type="button" data-id="bbogeul" data-msg="수영한 만큼 바다가 깊어지는 기록 앱이래. 너 생각나서 보내"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v7h14v-7"/></svg><span role="status">수영하는 친구에게 보내기</span></button>
       <ul class="shots" tabindex="0" aria-label="뽀글 화면">
         <li><p>수영한 만큼<br>깊이 내려가요</p><img src="shots/pop-dive.webp" alt="수심 1,130m에서 등불을 켜고 헤엄치는 화면" width="600" height="1140" loading="lazy"></li>
         <li><p>헤엄친 거리로<br>바다를 여행해요</p><img src="shots/pop-sea.webp" alt="부산 광안리에서 제주까지 온 길이 지도에 그려진 화면" width="600" height="1140" loading="lazy"></li>
@@ -132,7 +137,7 @@
 (function(){
   var d=document,fl=d.querySelector('.fl'),hero=d.querySelector('.hero');
   if(!('IntersectionObserver' in window)){d.documentElement.classList.remove('js');return}
-  d.querySelectorAll('.app>h2,.app>.say,.ostab,.app .shots li,.app .stores,.ask>h2,.ask>p,.ways a').forEach(function(e){e.classList.add('rv')});
+  d.querySelectorAll('.app>h2,.app>.say,.ostab,.app .shots li,.app .stores,.send,.ask>h2,.ask>p,.ways a').forEach(function(e){e.classList.add('rv')});
   var io=new IntersectionObserver(function(a){a.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -20% 0px'});
   d.querySelectorAll('.app,.ask').forEach(function(e){io.observe(e)});
   new IntersectionObserver(function(a){fl.classList.toggle('show',!a[a.length-1].isIntersecting)},{rootMargin:'-45% 0px 0px 0px'}).observe(hero);
@@ -160,6 +165,21 @@
   pick(/iPhone|iPad|iPod/.test(navigator.userAgent)?'ios':'and');addEventListener('resize',fit);addEventListener('load',fit);
   if(d.fonts&&d.fonts.ready)d.fonts.ready.then(fit);
 })();
+</script>
+<script>
+// 공유: 휴대폰 공유 창을 열고, 안 되는 브라우저에서는 주소를 복사한다. 앱별 버튼은 그 앱 안내로 바로 가는 주소를 보낸다
+document.querySelectorAll('#share,.send').forEach(function(b){
+  var t=b.querySelector('span'),old=t.textContent,u='https://kamakunholdings.github.io/'+(b.dataset.id?'#'+b.dataset.id:''),m=b.dataset.msg||'이거 너한테 필요할 것 같아서';
+  function manual(){prompt('아래 주소를 복사해 주세요',u)}
+  function copy(){
+    if(!(navigator.clipboard&&navigator.clipboard.writeText))return manual();
+    navigator.clipboard.writeText(u).then(function(){t.textContent='주소를 복사했어요';setTimeout(function(){t.textContent=old},2500)},manual);
+  }
+  b.addEventListener('click',function(){
+    if(navigator.share)navigator.share({title:'텐더오트 스튜디오',text:m,url:u}).catch(function(e){if(e.name!=='AbortError')copy()});
+    else copy();
+  });
+});
 </script>
 </body>
 </html>

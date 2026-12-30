@@ -127,3 +127,70 @@ footer{margin:40px calc(50% - 50vw) 0;padding:24px 16px calc(104px + env(safe-ar
 .shots.promo img{aspect-ratio:3/4;border:0;border-radius:18px;background:none;box-shadow:0 5px 14px rgba(23,33,47,.2)}
 @media (max-width:759px){.shots.promo{grid-auto-columns:calc(var(--ph)*.75);gap:12px}.shift{--ph:clamp(200px,calc(100svh - 386px),440px)}.shift .stores{margin-bottom:14px}}
 @media (min-width:900px){.shift .shots.promo{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3.35);gap:16px;overflow-x:auto;padding-bottom:18px}}
+
+/* 첫 화면: 누구에게 필요한 앱인지 먼저 보여 준다. 첫 페이지는 항상 밝은 색으로 */
+:root{color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#fff;--soft:#f2f5f8;--text:#17212f;--sub:#56637a;--line:#dbe1ea;--acc:#1b64da}}
+.hero{--b:#d5e4fb;--y:#fbecbd;justify-content:flex-start;padding:clamp(30px,7.2svh,64px) 0 28px}
+.hero h1{display:flex;justify-content:center;gap:6px;margin:0 0 clamp(24px,4.4svh,36px);font-size:clamp(29px,8.6vw,52px);white-space:nowrap}
+.hero h1 span{margin:0}
+.who{display:grid;gap:12px;width:100%;max-width:520px;margin:0;padding:0;list-style:none;text-align:left}
+.who,.share{animation:fade .5s both}
+.who a{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:24px;color:#26334a;text-decoration:none;line-height:1.35}
+.who a:active{opacity:.75}
+.who img{flex:none;width:62px;height:62px;border-radius:17px}
+.who .t{flex:1;min-width:0}
+.who em{display:block;width:max-content;margin:0 0 4px;padding:2px 9px;border-radius:99px;background:#fff;color:#56637a;font-style:normal;font-size:12px;font-weight:700}
+.who em.on{background:#3f68b3;color:#fff}
+.who b{display:block;font-size:17px;letter-spacing:-.045em}
+.who small{display:block;margin-top:1px;font-size:13.5px;color:#4a576d;letter-spacing:-.03em}
+.who i{flex:none;color:#3f68b3;font-style:normal;font-size:14px;font-weight:700;white-space:nowrap}
+.c-shift{background:#e4eefc}.c-haengcae{background:#fdf3d6}.c-overload{background:#e9ebef}.c-bbogeul{background:#dff3f5}
+.share{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:520px;min-height:52px;margin:16px 0 0;border:1.5px solid #cfd6e1;border-radius:99px;background:#fff;color:#26334a;font-family:inherit;font-size:16px;font-weight:600;line-height:1.3;cursor:pointer}
+.share:active{background:#f2f5f8}
+
+
+/* 인스타 안 브라우저(약 360x650)에서 한 화면에 들어온다 */
+.hero{padding:clamp(20px,6.2svh,60px) 0 20px}
+.hero h1{margin-bottom:clamp(16px,4svh,34px);font-size:clamp(26px,7.8vw,48px)}
+.who{gap:clamp(7px,1.25svh,14px)}
+.who a{padding:clamp(8px,1.6svh,15px) 14px}
+.who img{width:58px;height:58px;border-radius:16px}
+.who em{margin-bottom:3px;padding:1px 9px}
+.who b{font-size:16.5px}.who small{font-size:13px}
+.share{min-height:48px;margin-top:clamp(10px,2svh,18px);font-size:15px}
+
+/* 제목은 위아래 두 줄. 모션과 속도는 위의 기존 값을 그대로 쓴다. 카드는 움직이지 않는다 */
+.hero{padding-top:clamp(10px,3.4svh,56px)}
+.hero h1{display:block;margin-bottom:clamp(10px,2.6svh,32px);font-size:clamp(28px,8.2vw,54px);line-height:1.22}
+.hero h1 span{margin:0 auto}
+.who,.share{animation:none}
+
+/* 글자를 크게 쓰는 폰에서도 줄이 안 바뀌게: 더보기를 출시 표시 줄 오른쪽으로 올려 글자 자리를 넓힌다 */
+.who a{position:relative}
+.who a>i{position:absolute;top:clamp(9px,1.7svh,16px);right:16px;line-height:1.5}
+
+/* 글씨체: 라인시드. 크기는 제목, 누구에게 필요한지, 설명, 출시 표시와 더보기 순서로 작아진다 */
+body{font-family:"LINE Seed Sans KR",-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR",sans-serif}
+.top span{font-size:15px}.top small{font-size:11.5px}
+.top a+a{min-height:38px;padding:0 16px;font-size:13px}
+.hero h1{font-size:clamp(33px,9.2vw,54px);line-height:1.2;letter-spacing:-.035em}
+.who b{font-size:15.5px;letter-spacing:-.03em}
+.who small{font-size:12px;color:#5d687b;letter-spacing:-.02em}
+.who em{padding:2px 8px;font-size:10.5px}
+.who i{font-size:12px}
+.share{min-height:46px;font-size:13.5px}.share svg{width:18px;height:18px}
+@media (min-width:760px){.who b{font-size:18px}.who small{font-size:14px}.who em{font-size:12px}.who i{font-size:14px}.share{font-size:15px}}
+@media (max-width:759px){.app .say{font-size:14.5px;letter-spacing:-.035em}}
+
+/* 상세 사진: 옆에서 밀려 들어오면 첫 사진이 잘려 보여서, 글자처럼 아래에서 나타나게 한다 */
+.js .shots .rv{transform:translateY(26px)}
+.js .in .shots .rv{transform:none}
+@media (prefers-reduced-motion:reduce){.js .shots .rv{transform:none}}
+
+/* 앱별 공유 */
+.send{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;max-width:460px;min-height:44px;margin:-8px 0 14px;padding:0 14px;border:1.5px solid rgba(23,33,47,.28);border-radius:99px;background:none;color:inherit;font-family:inherit;font-size:14px;font-weight:700;letter-spacing:-.02em;cursor:pointer}
+.over .send{border-color:rgba(255,255,255,.4)}
+.send:active{background:rgba(255,255,255,.3)}
+.who{grid-auto-rows:1fr}
+.shift .send{margin-top:-4px}
