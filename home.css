@@ -118,3 +118,12 @@ footer{margin:40px calc(50% - 50vw) 0;padding:24px 16px calc(104px + env(safe-ar
 .pick li:nth-child(4){animation-delay:.96s}
 .hero .pick{grid-template-columns:repeat(4,1fr);max-width:620px}
 @media (max-width:759px){.hero .pick{grid-template-columns:repeat(2,1fr);max-width:300px;row-gap:22px;margin-top:32px}.fl{gap:2px}.fl a{min-width:44px}.fl .q{padding:0 14px}}
+
+/* 교대 한눈에: 안드로이드와 아이폰을 나눠 보여 준다 */
+.ostab{display:grid;grid-template-columns:1fr 1fr;gap:4px;max-width:460px;margin:0 0 12px;padding:4px;border-radius:99px;background:rgba(255,255,255,.55)}
+.ostab button{min-height:44px;border:0;border-radius:99px;background:none;color:#2f3b4e;font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;cursor:pointer}
+.ostab [aria-selected=true]{background:#fff;color:#17212f;box-shadow:0 1px 4px rgba(23,33,47,.18)}
+.os[hidden]{display:none}
+.shots.promo img{aspect-ratio:3/4;border:0;border-radius:18px;background:none;box-shadow:0 5px 14px rgba(23,33,47,.2)}
+@media (max-width:759px){.shots.promo{grid-auto-columns:calc(var(--ph)*.75);gap:12px}.shift{--ph:clamp(200px,calc(100svh - 386px),440px)}.shift .stores{margin-bottom:14px}}
+@media (min-width:900px){.shift .shots.promo{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3.35);gap:16px;overflow-x:auto;padding-bottom:18px}}
