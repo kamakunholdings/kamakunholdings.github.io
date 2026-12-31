@@ -194,3 +194,12 @@ body{font-family:"LINE Seed Sans KR",-apple-system,"Apple SD Gothic Neo","Noto S
 .send:active{background:rgba(255,255,255,.3)}
 .who{grid-auto-rows:1fr}
 .shift .send{margin-top:-4px}
+
+/* 카마쿤뷰어: 먹색에 노랑 */
+.c-viewer{background:#ece9e4}
+.app.viewer{background:#15110f;color:#fff}
+.viewer .say{color:#e6e1db}
+.viewer .stores span{border:0;background:#ffc83d;color:#15110f}
+.viewer .send{border-color:rgba(255,255,255,.4)}
+.hero .pick{grid-template-columns:repeat(5,1fr)}
+@media (max-width:759px){.hero .pick{grid-template-columns:repeat(2,1fr)}.fl a{min-width:40px}.fl img{width:32px;height:32px}.fl .home{padding:0 8px}.fl .q{padding:0 11px}}

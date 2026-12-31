@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/line-seed-sans-kr@6.0.2/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/line-seed-sans-kr@6.0.2/700.css">
 <link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="home.css?13">
+<link rel="stylesheet" href="home.css?14">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -22,6 +22,7 @@
       <h1><span><i>편리하고</i></span><span><i>유용하게</i></span></h1>
       <ul class="who" id="apps">
         <li><a class="c-shift" href="#shift"><img src="icon.png" alt="교대 한눈에" width="62" height="62"><span class="t"><b>교대·교번·스케줄 근무자</b><small>쉬는 날인데 알람에 깬 적 있다면</small></span><i>더보기 ›</i></a></li>
+        <li><a class="c-viewer" href="#viewer"><img src="viewer/icon.png" alt="카마쿤뷰어" width="62" height="62"><span class="t"><em>출시예정</em><b>폰으로 서류 받는 사람</b><small>문서 파일이 안 열릴 때</small></span><i>더보기 ›</i></a></li>
         <li><a class="c-haengcae" href="#haengcae"><img src="haengcae/icon.png" alt="행캐" width="62" height="62"><span class="t"><em>출시예정</em><b>월급이 스쳐 가는 직장인</b><small>다 어디 썼는지 모르겠다면</small></span><i>더보기 ›</i></a></li>
         <li><a class="c-overload" href="#overload"><img src="overload/icon.png" alt="오버로드" width="62" height="62"><span class="t"><em>출시예정</em><b>무게 까먹는 헬스인</b><small>저번에 몇 kg 들었더라?</small></span><i>더보기 ›</i></a></li>
         <li><a class="c-bbogeul" href="#bbogeul"><img src="bbogeul/icon.png" alt="뽀글" width="62" height="62"><span class="t"><em>출시예정</em><b>수영장 다니는 사람</b><small>오늘 몇 바퀴 돌았더라?</small></span><i>더보기 ›</i></a></li>
@@ -63,6 +64,20 @@
         </ul>
       </div>
       <div class="docs"><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용약관</a></div>
+    </section>
+
+    <section class="app viewer" id="viewer">
+      <h2>카마쿤뷰어</h2>
+      <p class="say">HWP, 엑셀, 워드, PDF를 한 앱에서.<br>보기는 무료, 회원가입도 없어요.</p>
+      <div class="stores"><span>출시 예정이에요</span></div>
+      <button class="send" type="button" data-id="viewer" data-msg="HWP랑 엑셀 파일을 폰에서 여는 앱이래. 너 생각나서 보내"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v7h14v-7"/></svg><span role="status">서류 자주 받는 친구에게 보내기</span></button>
+      <ul class="shots" tabindex="0" aria-label="카마쿤뷰어 화면">
+        <li><p>받은 문서를<br>바로 열어요</p><img src="shots/viewer-home.webp" alt="최근 문서가 보이는 카마쿤뷰어 첫 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>HWP 신청서도<br>폰에서 바로</p><img src="shots/viewer-hwp.webp" alt="참가 신청서를 연 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>엑셀 표도<br>그대로</p><img src="shots/viewer-xlsx.webp" alt="생활비 표를 연 화면" width="600" height="1140" loading="lazy"></li>
+        <li><p>글자도<br>고쳐요 <small>PRO</small></p><img src="shots/viewer-edit.webp" alt="문서를 고치는 화면" width="600" height="1140" loading="lazy"></li>
+      </ul>
+      <div class="docs"><a href="viewer/privacy.html">개인정보 처리방침</a><a href="viewer/terms.html">이용약관</a></div>
     </section>
 
     <section class="app cash" id="haengcae">
@@ -132,7 +147,7 @@
     © 2026 Tenderoat Studio
   </footer>
 </div>
-<nav class="fl" aria-label="바로 가기"><a class="home" href="#top">처음</a><a href="#shift"><img src="icon.png" alt="교대 한눈에" width="36" height="36"></a><a href="#haengcae"><img src="haengcae/icon.png" alt="행캐" width="36" height="36"></a><a href="#overload"><img src="overload/icon.png" alt="오버로드" width="36" height="36"></a><a href="#bbogeul"><img src="bbogeul/icon.png" alt="뽀글" width="36" height="36"></a><a class="q" href="#contact">문의</a></nav>
+<nav class="fl" aria-label="바로 가기"><a class="home" href="#top">처음</a><a href="#shift"><img src="icon.png" alt="교대 한눈에" width="36" height="36"></a><a href="#viewer"><img src="viewer/icon.png" alt="카마쿤뷰어" width="36" height="36"></a><a href="#haengcae"><img src="haengcae/icon.png" alt="행캐" width="36" height="36"></a><a href="#overload"><img src="overload/icon.png" alt="오버로드" width="36" height="36"></a><a href="#bbogeul"><img src="bbogeul/icon.png" alt="뽀글" width="36" height="36"></a><a class="q" href="#contact">문의</a></nav>
 <script>
 (function(){
   var d=document,fl=d.querySelector('.fl'),hero=d.querySelector('.hero');
